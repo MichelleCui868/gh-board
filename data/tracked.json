@@ -1124,13 +1124,6 @@
   "first_seen": "2026-11-05",
   "last_seen": "2026-11-28"
  },
- "ColinGPT9/clips-studio": {
-  "cats": [
-   "video"
-  ],
-  "first_seen": "2026-10-20",
-  "last_seen": "2026-11-28"
- },
  "Comfy-Org/ComfyUI": {
   "first_seen": "2026-10-20",
   "last_seen": "2026-11-15"
@@ -1533,14 +1526,6 @@
  "EasyTier/EasyTier": {
   "first_seen": "2026-10-21",
   "last_seen": "2026-10-22"
- },
- "Ebony-Vinyl/EAC-design-world": {
-  "first_seen": "2026-11-08",
-  "last_seen": "2026-11-15"
- },
- "Ebony-Vinyl/dsh-our-free-model": {
-  "first_seen": "2026-10-20",
-  "last_seen": "2026-11-28"
  },
  "EbookFoundation/free-programming-books": {
   "first_seen": "2026-11-07",
@@ -3074,6 +3059,10 @@
   "first_seen": "2026-10-20",
   "last_seen": "2026-10-20"
  },
+ "LooperSalty/AnyXboxX": {
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28"
+ },
  "LordixDemon/apple_watch_connector": {
   "first_seen": "2026-10-20",
   "last_seen": "2026-11-07"
@@ -4268,10 +4257,6 @@
  "PixarAnimationStudios/OpenUSD": {
   "first_seen": "2026-11-02",
   "last_seen": "2026-11-03"
- },
- "Pixel679-cmyk/windows-titlebar-blur-customizer": {
-  "first_seen": "2026-11-27",
-  "last_seen": "2026-11-28"
  },
  "Pluviobyte/saas-growth-agents": {
   "first_seen": "2026-11-23",
@@ -6190,6 +6175,10 @@
   "first_seen": "2026-10-29",
   "last_seen": "2026-11-16"
  },
+ "ZiZc3/VI-Patch": {
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28"
+ },
  "ZigZagBoi1/ScarlettPort": {
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-28"
@@ -6991,6 +6980,10 @@
  },
  "anomalyco/opencode": {
   "first_seen": "2026-10-20",
+  "last_seen": "2026-11-28"
+ },
+ "anomalyco/opencode-rune": {
+  "first_seen": "2026-11-28",
   "last_seen": "2026-11-28"
  },
  "anomalyco/rune": {
@@ -9045,6 +9038,10 @@
    "seo"
   ],
   "first_seen": "2026-10-20",
+  "last_seen": "2026-11-28"
+ },
+ "dazacode/vilauncher": {
+  "first_seen": "2026-11-28",
   "last_seen": "2026-11-28"
  },
  "dbeaver/dbeaver": {
@@ -16139,13 +16136,6 @@
   "first_seen": "2026-11-01",
   "last_seen": "2026-11-18"
  },
- "praseesh369/youtube-ai-video-editing-system": {
-  "cats": [
-   "video"
-  ],
-  "first_seen": "2026-11-22",
-  "last_seen": "2026-11-28"
- },
  "praveshagrawal/Website-2-APK-Builder": {
   "cats": [
    "seo"
@@ -17128,7 +17118,7 @@
   "first_seen": "2026-10-22",
   "last_seen": "2026-11-19"
  },
- "schematrix/HAS_Prepper_Disk": {
+ "schematrix/HAS_Disk": {
   "first_seen": "2026-11-10",
   "last_seen": "2026-11-25"
  },
@@ -17664,6 +17654,10 @@
   "first_seen": "2026-10-20",
   "last_seen": "2026-11-28"
  },
+ "sol1560/Captae": {
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28"
+ },
  "solidjs/solid": {
   "first_seen": "2026-11-06",
   "last_seen": "2026-11-28"
@@ -17900,6 +17894,10 @@
   "first_seen": "2026-10-22",
   "last_seen": "2026-11-28"
  },
+ "stellarr-studio/kelvaroq": {
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28"
+ },
  "stenzek/duckstation": {
   "first_seen": "2026-11-15",
   "last_seen": "2026-11-17"
@@ -18053,6 +18051,10 @@
    "office"
   ],
   "first_seen": "2026-10-20",
+  "last_seen": "2026-11-28"
+ },
+ "sunbird-tools/sunbird": {
+  "first_seen": "2026-11-28",
   "last_seen": "2026-11-28"
  },
  "sundios/SEO-Dashboard": {
