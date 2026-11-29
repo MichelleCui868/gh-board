@@ -8701,6 +8701,10 @@
   "first_seen": "2026-10-25",
   "last_seen": "2026-10-26"
  },
+ "coralogix/ng-native": {
+  "first_seen": "2026-10-21",
+  "last_seen": "2026-10-25"
+ },
  "cordiverse/cordis": {
   "first_seen": "2026-11-05",
   "last_seen": "2026-11-06"
@@ -8850,6 +8854,10 @@
   ],
   "first_seen": "2026-10-25",
   "last_seen": "2026-11-23"
+ },
+ "cuiyucheng0104-afk/beiming-engine": {
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
  },
  "cursor/plugins": {
   "first_seen": "2026-10-20",
@@ -9744,6 +9752,10 @@
   "first_seen": "2026-10-24",
   "last_seen": "2026-11-05"
  },
+ "emo666/t2can-lane-change": {
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
  "enactic/openarm": {
   "cats": [
    "embodied"
@@ -9804,6 +9816,10 @@
  },
  "erkamyaman/safe-anything": {
   "first_seen": "2026-11-24",
+  "last_seen": "2026-11-29"
+ },
+ "erkamyaman/unslop-anything": {
+  "first_seen": "2026-11-29",
   "last_seen": "2026-11-29"
  },
  "ersinkoc/AI-Video-Factory": {
@@ -13781,6 +13797,10 @@
   "first_seen": "2026-10-30",
   "last_seen": "2026-11-14"
  },
+ "mattzcarey/everystate": {
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
  "max-sixty/worktrunk": {
   "first_seen": "2026-10-20",
   "last_seen": "2026-11-29"
@@ -14607,6 +14627,10 @@
   "first_seen": "2026-10-20",
   "last_seen": "2026-11-29"
  },
+ "my-name-is-alan/iDuanJu": {
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29"
+ },
  "myissue-studio/vue-website-page-builder": {
   "cats": [
    "seo"
@@ -14907,10 +14931,6 @@
   ],
   "first_seen": "2026-10-20",
   "last_seen": "2026-11-29"
- },
- "ng-native/ng-native": {
-  "first_seen": "2026-10-21",
-  "last_seen": "2026-10-25"
  },
  "nganlinh4/oneclick-subtitles-generator": {
   "cats": [
@@ -15672,10 +15692,6 @@
  "opentoonz/opentoonz": {
   "first_seen": "2026-11-06",
   "last_seen": "2026-11-29"
- },
- "opentrap/opentrap": {
-  "first_seen": "2026-10-31",
-  "last_seen": "2026-11-17"
  },
  "openvinotoolkit/openvino": {
   "first_seen": "2026-10-24",
@@ -17133,7 +17149,7 @@
  },
  "samuelgursky/davinci-resolve-mcp": {
   "first_seen": "2026-11-23",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "samwhosung/benilla": {
   "first_seen": "2026-10-26",
@@ -17216,6 +17232,10 @@
  "scottsturrock/mate-wayland-desktop": {
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-29"
+ },
+ "scottsturrock/open-suite": {
+  "first_seen": "2026-10-31",
+  "last_seen": "2026-11-17"
  },
  "scraed/LanPaint": {
   "cats": [
