@@ -1548,20 +1548,21 @@
   "first_seen": "2026-10-20",
   "last_seen": "2026-11-13"
  },
- "DayMoonDevelopment/post-for-me": {
-  "cats": [
-   "social"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-18"
- },
  "DeadInternetStudios/100x-engineer-skill": {
   "first_seen": "2026-11-27",
+  "last_seen": "2026-12-18"
+ },
+ "DeadInternetStudios/unslop-godot": {
+  "first_seen": "2026-12-18",
   "last_seen": "2026-12-18"
  },
  "DeanChensj/jiangshan-map": {
   "first_seen": "2026-10-23",
   "last_seen": "2026-12-16"
+ },
+ "DeepCybo-PhysAI/360-JEPA": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
  },
  "DefectDojo/django-DefectDojo": {
   "first_seen": "2026-12-08",
@@ -2579,6 +2580,10 @@
   "first_seen": "2026-12-17",
   "last_seen": "2026-12-18"
  },
+ "IA-pour-adultes/ai-best-video-tool": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
  "IAAR-Shanghai/Awesome-AI-Memory": {
   "cats": [
    "knowledge"
@@ -3297,6 +3302,10 @@
  "LibreTranslate/LibreTranslate": {
   "first_seen": "2026-11-14",
   "last_seen": "2026-11-15"
+ },
+ "LightningTruss/Uncensored-AI-Generation": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
  },
  "Lightricks/LTX-Video": {
   "cats": [
@@ -7743,6 +7752,10 @@
   "first_seen": "2026-10-20",
   "last_seen": "2026-11-06"
  },
+ "anthropics/rattle": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
  "anthropics/sandbox-runtime": {
   "first_seen": "2026-10-24",
   "last_seen": "2026-12-04"
@@ -8588,6 +8601,10 @@
  "bex-co/bex": {
   "first_seen": "2026-12-10",
   "last_seen": "2026-12-17"
+ },
+ "bharinosha/portfolio-analysis": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
  },
  "bigedpauprof1983/commonvault": {
   "first_seen": "2026-12-08",
@@ -10136,10 +10153,6 @@
   "first_seen": "2026-11-11",
   "last_seen": "2026-11-12"
  },
- "dnyuyre998-cry/ai-image-make": {
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18"
- },
  "docker/compose": {
   "first_seen": "2026-10-21",
   "last_seen": "2026-12-17"
@@ -10872,10 +10885,6 @@
   ],
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-18"
- },
- "facebookincubator/muse-gadget-sdk": {
-  "first_seen": "2026-10-20",
-  "last_seen": "2026-10-31"
  },
  "facebookresearch/content-seal": {
   "cats": [
@@ -15367,6 +15376,10 @@
   "first_seen": "2026-11-06",
   "last_seen": "2026-12-13"
  },
+ "meta/muse-gadget-sdk": {
+  "first_seen": "2026-10-20",
+  "last_seen": "2026-10-31"
+ },
  "meta/rocksdb": {
   "first_seen": "2026-10-28",
   "last_seen": "2026-11-07"
@@ -17472,6 +17485,10 @@
  "pandas-dev/pandas": {
   "first_seen": "2026-11-06",
   "last_seen": "2026-11-17"
+ },
+ "panxxpan/Tela-H3-Studio": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
  },
  "papapitufo/atlas": {
   "first_seen": "2026-12-12",
@@ -19767,6 +19784,10 @@
   "first_seen": "2026-12-11",
   "last_seen": "2026-12-17"
  },
+ "stefaniaeth2/uncensored-ai-photo-video-generator": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
  "stenzek/duckstation": {
   "first_seen": "2026-11-15",
   "last_seen": "2026-11-17"
@@ -20430,13 +20451,6 @@
    "seo"
   ],
   "first_seen": "2026-10-22",
-  "last_seen": "2026-12-18"
- },
- "tinybirdco/web-analytics-starter-kit": {
-  "cats": [
-   "seo"
-  ],
-  "first_seen": "2026-11-04",
   "last_seen": "2026-12-18"
  },
  "tinygo-org/tinygo": {
@@ -21371,6 +21385,10 @@
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-08"
  },
+ "web-casa/divemakeup": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
  "webasyst/webasyst-framework": {
   "cats": [
    "ecommerce"
@@ -22100,6 +22118,10 @@
  "yeyuxin777/baoyan-agent-benchmark": {
   "first_seen": "2026-10-20",
   "last_seen": "2026-11-10"
+ },
+ "yhirose/cpp-httplib": {
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
  },
  "yihui-dev/awesome-opus5-5-videos": {
   "first_seen": "2026-10-20",
