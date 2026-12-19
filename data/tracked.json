@@ -724,6 +724,10 @@
   "first_seen": "2026-10-20",
   "last_seen": "2026-12-11"
  },
+ "Anil-matcha/open-skydive": {
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
  "Anil-matcha/suparagent": {
   "first_seen": "2026-10-24",
   "last_seen": "2026-11-05"
@@ -1080,6 +1084,10 @@
  "BlueHeisenberg/SCSKiller": {
   "first_seen": "2026-10-20",
   "last_seen": "2026-10-28"
+ },
+ "Bndrwe/bob": {
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
  },
  "BookracyFOS/bookracy": {
   "first_seen": "2026-11-01",
@@ -5839,7 +5847,7 @@
   "first_seen": "2026-10-22",
   "last_seen": "2026-12-19"
  },
- "Swordpdf/ps5-mvfg": {
+ "Swordpdf/ps5-fgng": {
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-19"
  },
@@ -9218,6 +9226,10 @@
   "first_seen": "2026-11-22",
   "last_seen": "2026-12-19"
  },
+ "chen9965/shift": {
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
  "chenglou/handwired": {
   "first_seen": "2026-10-20",
   "last_seen": "2026-11-13"
@@ -9989,7 +10001,7 @@
  },
  "deepseek-ai/3FS": {
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-11"
+  "last_seen": "2026-12-19"
  },
  "deepseek-ai/DeepEP-Ascend": {
   "first_seen": "2026-12-06",
@@ -10635,6 +10647,10 @@
    "seo"
   ],
   "first_seen": "2026-10-22",
+  "last_seen": "2026-12-19"
+ },
+ "emberian/swarmholler": {
+  "first_seen": "2026-12-19",
   "last_seen": "2026-12-19"
  },
  "embodied-ai-nexus/Eden": {
@@ -11374,6 +11390,10 @@
    "audio"
   ],
   "first_seen": "2026-10-20",
+  "last_seen": "2026-12-19"
+ },
+ "fundotinc/joyride": {
+  "first_seen": "2026-12-19",
   "last_seen": "2026-12-19"
  },
  "future-agi/future-agi": {
@@ -14611,10 +14631,6 @@
   "first_seen": "2026-11-28",
   "last_seen": "2026-12-19"
  },
- "linknimiball1974/ai-texture-forge": {
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-12-10"
- },
  "linzhiqiu/t2v_metrics": {
   "cats": [
    "art"
@@ -15096,6 +15112,10 @@
    "seo"
   ],
   "first_seen": "2026-10-20",
+  "last_seen": "2026-12-19"
+ },
+ "marcoarment/flame": {
+  "first_seen": "2026-12-19",
   "last_seen": "2026-12-19"
  },
  "marcosmodly/marketing-skill": {
@@ -18752,6 +18772,10 @@
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-06"
  },
+ "rustyardorg/rustyard": {
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
  "ruvnet/RuView": {
   "first_seen": "2026-10-26",
   "last_seen": "2026-12-18"
@@ -20371,6 +20395,10 @@
    "automation"
   ],
   "first_seen": "2026-10-20",
+  "last_seen": "2026-12-19"
+ },
+ "the-shop/mitnc": {
+  "first_seen": "2026-12-19",
   "last_seen": "2026-12-19"
  },
  "thedaviddias/llms-txt-hub": {
