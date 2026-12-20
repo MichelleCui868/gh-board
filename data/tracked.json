@@ -3113,6 +3113,10 @@
   "first_seen": "2026-10-20",
   "last_seen": "2026-12-20"
  },
+ "KrisWuli006/k-graph-saas": {
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
  "Kronop/vibe-aso": {
   "cats": [
    "seo"
@@ -5099,6 +5103,10 @@
   "first_seen": "2026-12-11",
   "last_seen": "2026-12-20"
  },
+ "RitOnchain/opentick": {
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
  "Robbyant/lingbot-map-v2": {
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-20"
@@ -6054,6 +6062,10 @@
  "TensaikunYT/Videohub": {
   "first_seen": "2026-11-19",
   "last_seen": "2026-12-10"
+ },
+ "TestingSpecialist999/Global-AI-API-Gateway-Rankings": {
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
  },
  "Tezumie/Image-to-Pixel": {
   "cats": [
@@ -8890,6 +8902,13 @@
   "first_seen": "2026-10-20",
   "last_seen": "2026-12-20"
  },
+ "bulletphysics/tiny-differentiable-simulator": {
+  "cats": [
+   "embodied"
+  ],
+  "first_seen": "2026-10-20",
+  "last_seen": "2026-12-20"
+ },
  "bulolo/CatWiki": {
   "cats": [
    "knowledge"
@@ -9579,6 +9598,10 @@
  "crimera/piko": {
   "first_seen": "2026-10-24",
   "last_seen": "2026-12-13"
+ },
+ "crispens/fanqiecli": {
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
  },
  "crmne/spotifast": {
   "first_seen": "2026-10-27",
@@ -10747,13 +10770,6 @@
  "erweixin/langshift.dev": {
   "cats": [
    "knowledge"
-  ],
-  "first_seen": "2026-10-20",
-  "last_seen": "2026-12-20"
- },
- "erwincoumans/tiny-differentiable-simulator": {
-  "cats": [
-   "embodied"
   ],
   "first_seen": "2026-10-20",
   "last_seen": "2026-12-20"
@@ -12434,6 +12450,10 @@
  "hfwang2001/PhysCapBench": {
   "first_seen": "2026-11-29",
   "last_seen": "2026-12-01"
+ },
+ "hg552/magpie-armor": {
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
  },
  "hi-harness/hi-harness": {
   "first_seen": "2026-12-16",
@@ -17645,7 +17665,7 @@
  },
  "pengx17/live2d-forge": {
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-20"
  },
  "perfectgf/lora-dataset-studio": {
   "cats": [
@@ -19837,6 +19857,10 @@
  },
  "stefaniaeth2/uncensored-ai-photo-video-generator": {
   "first_seen": "2026-12-18",
+  "last_seen": "2026-12-20"
+ },
+ "stencil-hq/tern": {
+  "first_seen": "2026-12-20",
   "last_seen": "2026-12-20"
  },
  "stenzek/duckstation": {
