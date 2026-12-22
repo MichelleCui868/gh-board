@@ -1261,7 +1261,7 @@
  },
  "Christ9038/Ydisks-Xianyu-Helper": {
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "ChromeDevTools/chrome-devtools-mcp": {
   "first_seen": "2026-10-27",
@@ -2910,6 +2910,10 @@
   "first_seen": "2026-10-20",
   "last_seen": "2026-11-17"
  },
+ "JoasASantos/artex-arsenal-kit": {
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
  "JoeanAmier/XHS-Downloader": {
   "cats": [
    "social"
@@ -3350,10 +3354,6 @@
  "LibreTranslate/LibreTranslate": {
   "first_seen": "2026-11-14",
   "last_seen": "2026-11-15"
- },
- "LightningTruss/Uncensored-AI-Generation": {
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-22"
  },
  "Lightricks/LTX-Video": {
   "cats": [
@@ -6307,10 +6307,6 @@
   "first_seen": "2026-11-03",
   "last_seen": "2026-12-10"
  },
- "VGLALALA/vodka-rdna": {
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22"
- },
  "VITASID57/bluntcore-intimacy-lab": {
   "first_seen": "2026-10-24",
   "last_seen": "2026-11-14"
@@ -8684,7 +8680,7 @@
  },
  "bharinosha/portfolio-analysis": {
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "bigedpauprof1983/commonvault": {
   "first_seen": "2026-12-08",
@@ -13717,6 +13713,10 @@
   "first_seen": "2026-10-20",
   "last_seen": "2026-12-22"
  },
+ "joranemla/hotd0g-files": {
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
  "jordan-gibbs/hyperresearch": {
   "first_seen": "2026-11-03",
   "last_seen": "2026-11-04"
@@ -14153,7 +14153,7 @@
  },
  "kingcharleslzy-ai/dsh-purge": {
   "first_seen": "2026-10-26",
-  "last_seen": "2026-11-14"
+  "last_seen": "2026-12-22"
  },
  "kinngh/shopify-nextjs-prisma-app": {
   "cats": [
@@ -19538,10 +19538,6 @@
  "skizzophrenic/SquachWatch-CYD": {
   "first_seen": "2026-11-09",
   "last_seen": "2026-12-21"
- },
- "skuza-oss/vodka": {
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-22"
  },
  "skydive-project/skydive": {
   "first_seen": "2026-12-18",
