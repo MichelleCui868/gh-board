@@ -2910,6 +2910,10 @@
   "first_seen": "2026-11-07",
   "last_seen": "2026-11-09"
  },
+ "Jonnyhlkw/free-home-line": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
  "Jonnyhlkw/muse-xkit": {
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-23"
@@ -3573,6 +3577,10 @@
  "MaryCache/imozuru": {
   "first_seen": "2026-10-20",
   "last_seen": "2026-12-13"
+ },
+ "MassLab-SII/WorldAAKit": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
  },
  "MasterKPG/rust-glass": {
   "first_seen": "2026-12-23",
@@ -4840,6 +4848,10 @@
    "image"
   ],
   "first_seen": "2026-10-20",
+  "last_seen": "2026-12-23"
+ },
+ "PycKamil/skyfall": {
+  "first_seen": "2026-12-23",
   "last_seen": "2026-12-23"
  },
  "QAQLeonard/a7c2-tools": {
@@ -9124,10 +9136,6 @@
  "cayden970207/nb3-pixel-character-craft": {
   "first_seen": "2026-12-14",
   "last_seen": "2026-12-23"
- },
- "ccch1mneyyy/dsh-Go": {
-  "first_seen": "2026-10-30",
-  "last_seen": "2026-11-23"
  },
  "ccfddl/ccf-deadlines": {
   "cats": [
@@ -14736,10 +14744,6 @@
   "first_seen": "2026-10-20",
   "last_seen": "2026-12-23"
  },
- "lmdk321321/AI-API-Gateway-Rankings": {
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-23"
- },
  "lnkiai/m3e-canvas": {
   "first_seen": "2026-11-17",
   "last_seen": "2026-11-18"
@@ -16853,6 +16857,10 @@
   "first_seen": "2026-11-28",
   "last_seen": "2026-12-04"
  },
+ "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
  "nyosegawa/speech.cpp": {
   "first_seen": "2026-12-14",
   "last_seen": "2026-12-19"
@@ -17630,6 +17638,10 @@
  },
  "pengx17/live2d-forge": {
   "first_seen": "2026-12-17",
+  "last_seen": "2026-12-23"
+ },
+ "pepedd864/open-remote": {
+  "first_seen": "2026-12-23",
   "last_seen": "2026-12-23"
  },
  "perfectgf/lora-dataset-studio": {
@@ -19796,10 +19808,6 @@
  "steelbrain/reims-vgpu": {
   "first_seen": "2026-12-11",
   "last_seen": "2026-12-20"
- },
- "stefaniaeth2/uncensored-ai-photo-video-generator": {
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-23"
  },
  "stencil-hq/tern": {
   "first_seen": "2026-12-20",
