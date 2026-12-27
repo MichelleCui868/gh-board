@@ -3678,6 +3678,10 @@
   "first_seen": "2026-10-29",
   "last_seen": "2026-12-04"
  },
+ "MeshCentral-org/MeshCentral": {
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10"
+ },
  "MewX/light-novel-library_Wenku8_Android": {
   "first_seen": "2026-10-20",
   "last_seen": "2026-12-04"
@@ -6721,10 +6725,6 @@
   "first_seen": "2026-12-18",
   "last_seen": "2026-12-19"
  },
- "Ylianst/MeshCentral": {
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
- },
  "Yoast/wordpress-seo": {
   "cats": [
    "seo"
@@ -8239,7 +8239,7 @@
  },
  "arjun988/blender-skills": {
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "arkanapatrick/AI-Waifu-Generator": {
   "first_seen": "2026-12-21",
@@ -8307,6 +8307,10 @@
  "asgeirtj/system_prompts_leaks": {
   "first_seen": "2026-11-13",
   "last_seen": "2026-12-21"
+ },
+ "ashhart/HKV": {
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
  },
  "ashhart/TensorFold": {
   "first_seen": "2026-11-12",
@@ -8742,6 +8746,10 @@
  },
  "bevyengine/bevy": {
   "first_seen": "2026-10-20",
+  "last_seen": "2026-12-27"
+ },
+ "bex-co/beancount-io": {
+  "first_seen": "2026-12-27",
   "last_seen": "2026-12-27"
  },
  "bex-co/bex": {
@@ -9198,6 +9206,10 @@
    "job"
   ],
   "first_seen": "2026-10-20",
+  "last_seen": "2026-12-27"
+ },
+ "canaone-ca/canada-one": {
+  "first_seen": "2026-12-27",
   "last_seen": "2026-12-27"
  },
  "canonical/multipass": {
@@ -11693,6 +11705,10 @@
  "gelenmedya/rustyfiles": {
   "first_seen": "2026-11-23",
   "last_seen": "2026-12-06"
+ },
+ "geliatikah/solara": {
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
  },
  "genalyu/office-cursor": {
   "first_seen": "2026-12-16",
@@ -15336,7 +15352,7 @@
  },
  "margbug01/OpenBar": {
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "margelo/nitro-ui": {
   "first_seen": "2026-12-04",
